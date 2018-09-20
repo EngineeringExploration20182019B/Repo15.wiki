@@ -36,4 +36,44 @@ Obtain the information through basic survey and customer interaction and arrive 
 |04|The bug robot must be energy efficient|
 |05|The bug robot must be cost effective|
 
+**1.2 Prioritize the identified design objectives**
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+
+|Objectives|Cost effective|User friendly|rugged	score|
+|----------|--------------|-------------|------------|
+|Cost effective|****|1|1|2|
+|User friendly|1|****|1|2|
+|rugged|1|1|****|2|
+
+Rank the objectives in order of decreasing value of importance and the list is  
+1.rugged.
+
+2.user friendly.
+
+3.cost effective.
+
+_Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows_
+
+**_1.3 Identify constraints_**
+
+1.size of the scorpion should be about 18-20 inches
+
+2. 3D printed plastic parts for exoskeleton
+
+3.it must weighs between 1.5-1.8 kg.
+
+**_3.identify functions_**
+
+1.The bug robot must move front back and in all directions.
+
+2.The bug robot should toggle up and down.
+
+3.The bug robot should sting the person who comes and touches it
+
+
+
+
+
+
 
