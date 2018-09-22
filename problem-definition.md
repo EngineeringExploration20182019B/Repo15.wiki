@@ -55,6 +55,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 _Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows_
 
+
 **_1.3 Identify constraints_**
 
 1.size of the scorpion should be about 18-20 inches
