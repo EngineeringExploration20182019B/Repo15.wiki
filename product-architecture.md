@@ -1,0 +1,25 @@
+### Below are the identified and prioritized objects
+1.It should be rugged.
+
+2.It should be user friendly.
+
+3.It should be cost effective.
+
+### Assign the weight age for the stated objectives:
+|objectives|weight age| 
+|----------|----------|
+|user friendly|8|
+|rugged|7|
+|cost effective|5|
+
+## PUGH CHART
+|objectives|concept 1|concept 2|concept 3|concept 4|
+|----------|---------|---------|---------|---------|
+|user friendly|+|++|DATUM|+|
+|rugged|++|+|DATUM|-|
+|cost effective|+|+|DATUM|-|
+|+score|27|28|0|8|
+|-score|0|0|0|-12|
+|total|27|28|0|-4|
+
+**The best concept selected is concept 2**
