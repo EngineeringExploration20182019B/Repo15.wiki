@@ -33,3 +33,5 @@
 |total|27|28|0|-4|
 
 **The best concept selected is concept 2**
+
+![imag3649](https://user-images.githubusercontent.com/42281077/45945098-00c64580-c00a-11e8-8a1d-c62a09a977a7.jpg)
