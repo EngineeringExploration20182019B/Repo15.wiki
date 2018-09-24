@@ -97,6 +97,113 @@ the ‘confined space crawling’ apparatus tested their movements in vertical s
 3D printed skeleton structures for the scorpion and 3D printed casing for the looks and aesthetics to visualize a scorpion.
                                                      
 
+-table -
+
+
+#The direct solutions available for our need statements are the same such as the ‘scorpion hexapod robot’ which is present above and ‘bionic opter’
+
+## The bionic opter
+
+Bionic opter which is basically a hovering dragonfly robot, it can hover in mid-air, moreover in all directions, and glide without even beating its wings like an eagle for short distances within the range of the wireless module.
+
+![](![](https://goo.gl/5GZFoY) )
+
+
+The structural layout of the bionic opter 
+
+->it has a wing span of 63cm. 
+
+->the length(tip of the head to the tail) measures about 44cm.
+
+->it weighs about 175grams.
+
+->each of its four wings has a carbon fibre frame covered by a polyester membrane, and these wings can be twisted up-to 90 degrees from the horizontal position. 
+
+->the wings flapping frequency is between 15Hz to 20Hz.
+
+->the bionic opter is sturdy lightweight, the mechanical system is fashioned from aluminium, and 3D parts of polyamide and terpolymer for its exoskeleton making its appearance as that of a dragon fly.
+
+
+
+->the electronics parts comprise of  :-                                          	
+
+ARM microcontroller.                                                                      	
+
+Position sensors.                                                                               	
+
+Two Lipo cells.
+
+2.5 Ghz wireless module for connectivity with the user.
+
+Servo motors[8]
+
+PRINICPLE OF DRAGON FLY BUG BOT:-
+principles from biology—the ratio of the wing area to the body mass and the wingbeat frequency, the airframe will work as exoskeleton , actuators as flight muscles,  transmission as thorax, and air foils as wings. 
+The function of each component  is simple. The airframe must provide a solid mechanical ground for the actuators and transmission. The actuators power the thorax at mechanical resonance. The transmission maps actuator movements to the desired wing motions. Finally, the air foils must remain rigid to maintain their shape in a number of radically different aerodynamic conditions.[9]
+
+# 5-IDEAS DERIVED FOR OUR COURSE PROJECT FROM THE FOLLOWING SOURCES:
+
+## I)Museum visit ; 
+
+We visited the Visvesvaraya Industrial and Technological Museum in our childhood days. We have some memories, of the things and models that we explored and what sciences we learned understood and perceived over there at that place . One among them is the .Gigantic robot (Dinosaur) which was kept for audience to visualize how actually Dinosaurs were there then. From which we derive our knowledge for our course project. How the robot is displayed In a museum, what are the interactive activities it does for the audience.( visual movement and sound effects )
+
+![](https://goo.gl/sESgM4)
+
+# 8-Calculate cost estimation for the existing solution.
+Taking all the tools and actuators motors hinges the 3D designed parts into consideration the best and an effective cost will be around 4,000 –5,000 INR
+
+It all depends on the type of robot you are aspiring  to make and the one in demand. If you want to make a  simple programmable line tracer robot, you can get all the parts like Arduino, motors, Chassis , Battery and other related stuff in 4,000 – 5,000 INR
+So, the minimum cost of making robot is dependent of the kind of robot we are trying to design.
+
+
+
+# References:-                                                                                                                       
+## Links of the information gathered :
+[1]-oxford dictionary.
+
+[2]- https://all3dp.com/3d-printed-robot-scorpion-will-stab/
+
+[3]- https://bit.ly/2CdqfQ7
+
+[4]- https://bit.ly/2wzzPXd
+
+[5]- https://newatlas.com/scorpion-hexapod/42171/
+
+[6]-https://bit.ly/2NySAkN
+
+[7]-https://goo.gl/CpMpR3
+
+[8]- https://newatlas.com/festo-robot-dragonfly-bionicopter/26874/
+
+[9]- https://bit.ly/2wu86rT
+
+## Links of the images :
+
+1-https://bit.ly/2wwFuNL
+
+2-https://bit.ly/2N4JWh5
+
+3-https://bit.ly/2MFnw6M
+
+4-https://bit.ly/2oliBsW
+
+5-https://bit.ly/2MFpx2Q
+
+6-https://bit.ly/2LGoDxB
+
+7-https://bit.ly/2PSnYfG
+
+8-https://bit.ly/2Pp4y19
+
+9-https://bit.ly/2Nzs5f7
+
+10-https://bit.ly/2Nzs5f7
+
+11-https://bit.ly/2wvedMy
+
+12-https://goo.gl/5GZFoY
+
+13-https://goo.gl/sESgM4
 
 
 
