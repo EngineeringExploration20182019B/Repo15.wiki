@@ -43,8 +43,9 @@ Most of the robobee size is about 19mm diameter and it is the size of penny of u
 “The sight of a cockroach on the run may strike fear into your heart, but what if it were running to save you?”
 CRAM a robot that typically looks like cockroach. CRAM (Compressible Robot with Articulated Mechanisms.) 
 
-### 1] How the cockroach testing is made?  
-                                                                                                                                                           ->They tested the cockroach movement in a small horizontal space, while the ‘confined space crawling’ apparatus tested their movements in vertical space.
+### 1] How the cockroach testing is made?
+->They tested the cockroach movement in a small horizontal space, while 
+the ‘confined space crawling’ apparatus tested their movements in vertical space.
 
 ->The cockroaches   can travel rapidly in small vertical spaces of size 3mm and horizontal of 4mm.
 
@@ -94,10 +95,7 @@ CRAM a robot that typically looks like cockroach. CRAM (Compressible Robot with 
 ## 4)COMPONENTS AND SUB-COMPONENTS FOR OUR PROJECT:
 
 3D printed skeleton structures for the scorpion and 3D printed casing for the looks and aesthetics to visualize a scorpion.
-
-|Sl no.|	Components        |        Mechanism / Working principle identified    | Links    |
-|------|--------------------------|----------------------------------------------------|----------|   
-|------| Mechanical | Electronics |----------------------------------------------------|----------|                                                          
+                                                     
 
 
 
