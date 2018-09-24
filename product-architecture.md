@@ -1,6 +1,9 @@
 ![imag3646](https://user-images.githubusercontent.com/42281077/45944669-9a8cf300-c008-11e8-9005-1b540c5fbc32.jpg)
 
 
+![imag3645](https://user-images.githubusercontent.com/42281077/45944892-66fe9880-c009-11e8-8159-feaaa2775ff1.jpg)
+
+
 
 ### Below are the identified and prioritized objects
 1.It should be rugged.
