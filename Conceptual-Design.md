@@ -24,6 +24,9 @@ weighing about 1.5 to 1.8 kg and is rugged, user friendly and cost effective. Th
 # Concept 4]
 ![4](https://user-images.githubusercontent.com/42533339/49501750-a105d980-f899-11e8-8a25-5375cd3d35bd.jpg)
 # Task 2.8: Geometric Layout
+# 1)
+![gl1](https://user-images.githubusercontent.com/42533339/49501946-0a85e800-f89a-11e8-844f-eaab0d4aef08.jpg)
+
 
 
 
