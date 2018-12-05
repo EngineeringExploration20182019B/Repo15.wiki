@@ -16,6 +16,8 @@ weighing about 1.5 to 1.8 kg and is rugged, user friendly and cost effective. Th
 
 # Task 2.7:In the above table draw the selection path showing the concepts.Draw the four conceptual models.
 # Concept 1]
+![1](https://user-images.githubusercontent.com/42533339/49501037-02c54400-f898-11e8-80f1-016c4c2f15e8.jpg)
+
 
 
 
