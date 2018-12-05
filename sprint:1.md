@@ -8,3 +8,6 @@ chassi
 
 
 3D-printed parts
+
+
+![whatsapp image 2018-11-07 at 8 24 11 pm](https://user-images.githubusercontent.com/42533339/49499572-6d748080-f894-11e8-975e-48491c874996.jpeg)
