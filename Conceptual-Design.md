@@ -8,6 +8,9 @@ weighing about 1.5 to 1.8 kg and is rugged, user friendly and cost effective. Th
 # Task 2.3:Functional structure(Write detailed sub function for each Use case)
 ![2 3](https://user-images.githubusercontent.com/42533339/49498642-be36aa00-f891-11e8-965b-37276eb15e78.png)
 # Task 2.4: List the inputs,outputs of the system and represent black box model
+![2 4](https://user-images.githubusercontent.com/42533339/49498799-38672e80-f892-11e8-809f-b1b6f22b318a.png)
+# Task 2.5: Write the glass box representation of the above system
+
 
 
 
