@@ -11,6 +11,8 @@ weighing about 1.5 to 1.8 kg and is rugged, user friendly and cost effective. Th
 ![2 4](https://user-images.githubusercontent.com/42533339/49498799-38672e80-f892-11e8-809f-b1b6f22b318a.png)
 # Task 2.5: Write the glass box representation of the above system
 ![2 5](https://user-images.githubusercontent.com/42533339/49498987-cf33eb00-f892-11e8-8a8c-bd6d31930373.png)
+# Task 2.6: Complete the morphological chart by exploring the alternative means of achieving the sub-functions(You are allowed to use Internet to explore means)
+
 
 
 
