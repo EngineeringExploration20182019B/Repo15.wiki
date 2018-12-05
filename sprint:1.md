@@ -23,4 +23,9 @@ circuit Diagram
 
 ![whatsapp image 2018-12-05 at 1 52 48 pm](https://user-images.githubusercontent.com/42533339/49499839-2e92fa80-f895-11e8-8ed2-4eee1a7f35da.jpeg)
 
+assembled part
+
+![whatsapp image 2018-12-05 at 1 55 57 pm](https://user-images.githubusercontent.com/42533339/49499989-934e5500-f895-11e8-96f4-37383b35a439.jpeg)
+
+
 
