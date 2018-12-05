@@ -14,6 +14,9 @@ weighing about 1.5 to 1.8 kg and is rugged, user friendly and cost effective. Th
 # Task 2.6: Complete the morphological chart by exploring the alternative means of achieving the sub-functions(You are allowed to use Internet to explore means)
 <img width="647" alt="2 6" src="https://user-images.githubusercontent.com/42533339/49500010-a2cd9e00-f895-11e8-9170-14a59874851c.png">
 
+# Task 2.7:In the above table draw the selection path showing the concepts.Draw the four conceptual models.
+# Concept 1]
+
 
 
 
