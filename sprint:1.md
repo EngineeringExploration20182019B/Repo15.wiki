@@ -18,3 +18,9 @@ LEGS
 
 ![whatsapp image 2018-12-05 at 1 50 19 pm](https://user-images.githubusercontent.com/42533339/49499711-d5c36200-f894-11e8-858d-5450619b2ad3.jpeg)
 
+
+circuit Diagram
+
+![whatsapp image 2018-12-05 at 1 52 48 pm](https://user-images.githubusercontent.com/42533339/49499839-2e92fa80-f895-11e8-8ed2-4eee1a7f35da.jpeg)
+
+
