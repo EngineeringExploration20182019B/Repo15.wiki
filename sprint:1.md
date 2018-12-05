@@ -11,3 +11,10 @@ chassi
 
 
 ![whatsapp image 2018-11-07 at 8 24 11 pm](https://user-images.githubusercontent.com/42533339/49499572-6d748080-f894-11e8-975e-48491c874996.jpeg)
+
+
+LEGS
+
+
+![whatsapp image 2018-12-05 at 1 50 19 pm](https://user-images.githubusercontent.com/42533339/49499711-d5c36200-f894-11e8-858d-5450619b2ad3.jpeg)
+
