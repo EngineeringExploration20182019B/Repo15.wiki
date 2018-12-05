@@ -19,6 +19,9 @@ weighing about 1.5 to 1.8 kg and is rugged, user friendly and cost effective. Th
 ![1](https://user-images.githubusercontent.com/42533339/49501037-02c54400-f898-11e8-80f1-016c4c2f15e8.jpg)
 # Concept 2]
 ![2](https://user-images.githubusercontent.com/42533339/49501175-461fb280-f898-11e8-89c8-111b72277938.jpg)
+# Concept 3]
+![3](https://user-images.githubusercontent.com/42533339/49501651-6439e280-f899-11e8-84aa-7d02c8757b75.jpg)
+
 
 
 
